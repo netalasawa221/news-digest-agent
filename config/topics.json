@@ -1,0 +1,18 @@
+{
+  "digest_name": "Netal's News Digest",
+  "max_results_per_topic": 5,
+  "topics": [
+    {
+      "name": "AI Internships (US / NYC / Remote)",
+      "query": "AI internship 2026 OR machine learning intern 2026 OR applied scientist intern 2026 NYC OR remote"
+    },
+    {
+      "name": "Visa / OPT / H1B updates",
+      "query": "STEM OPT update 2026 H-1B policy update USCIS"
+    },
+    {
+      "name": "NYC tech events",
+      "query": "NYC tech meetup AI event this week"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+
+# Env files / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+
+# Logs / DB
+*.log
+*.sqlite3
+*.db
+data/
+
+news-digest-agent/
